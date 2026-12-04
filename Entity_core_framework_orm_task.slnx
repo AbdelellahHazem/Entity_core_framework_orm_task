@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Entity_framework_core_orm_task2/Entity_framework_core_orm_task2.csproj" />
+  <Project Path="Entity_core_framework_orm_task.csproj" />
+</Solution>
